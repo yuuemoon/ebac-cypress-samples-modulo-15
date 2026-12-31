@@ -10,12 +10,13 @@ context('Misc', () => {
 
     // cy.end is useful when you want to end a chain of commands
     // and force Cypress to re-query from the root element
-    cy.get('.misc-table').within(() => {
-      // ends the current chain and yields null
-      cy.contains('Cheryl').click().end()
+    // The public Kitchen Sink page no longer contains .misc-table.
+    // Use its current form to exercise the same command-chain behavior.
+    cy.get('.misc-form').within(() => {
+      cy.get('#name').click().should('be.focused').end()
 
-      // queries the entire table again
-      cy.contains('Charles').click()
+      // Begin a new chain from the form scope.
+      cy.get('#description').click().should('be.focused')
     })
   })
 
