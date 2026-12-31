@@ -37,7 +37,7 @@ Para gerar o relatório estático:
 npm run report:generate
 ```
 
-A configuração do Cypress habilita os vídeos de execução. O script `pretest` limpa os resultados antigos antes de cada execução, evitando duplicação no relatório.
+A configuração do Cypress habilita os vídeos de execução. O package-lock.json foi gerado pelo npm durante o pipeline do GitHub Actions e versionado para registrar as dependências exatas. O script `pretest` limpa os resultados antigos antes de cada execução, evitando duplicação no relatório.
 
 ## GitHub Actions
 
@@ -52,4 +52,6 @@ A fonte de publicação em Settings > Pages deve ser GitHub Actions. Essa opçã
 
 ## Compatibilidade
 
-O Cypress 15.21.2 mantém a linha 15 do projeto oficial e corrige a incompatibilidade com Chrome 158 ou posterior (erro `* is not a valid URL`). Os testes originais não foram alterados.
+O Cypress 15.21.2 mantém a linha 15 do projeto oficial e corrige a incompatibilidade com Chrome 158 ou posterior (erro `* is not a valid URL`). A estrutura e os 20 arquivos do projeto base foram mantidos.
+
+O cenário de .end() em misc.cy.js utiliza os dois campos do formulário de exemplo, pois a página pública do Kitchen Sink removeu a tabela antiga .misc-table. O objetivo do cenário foi preservado; nenhum teste foi excluído.
