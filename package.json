@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "cypress": "^15.1.0"
+    "cypress": "15.21.2"
   },
   "devDependencies": {
     "allure-cypress": "3.16.0",

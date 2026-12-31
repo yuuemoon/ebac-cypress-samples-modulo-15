@@ -49,3 +49,7 @@ O workflow [teste-ci.yml](.github/workflows/teste-ci.yml) executa os testes no U
 O relatório é gerado e enviado como artefato do pipeline. A publicação usa o GitHub Pages via Actions, com as permissões restritas ao job de publicação da branch main. Pull requests executam os testes, mas não publicam o relatório.
 
 A fonte de publicação em Settings > Pages deve ser GitHub Actions. Essa opção permite atualizar o relatório automaticamente sem token pessoal ou commit em uma branch de publicação.
+
+## Compatibilidade
+
+O Cypress 15.21.2 mantém a linha 15 do projeto oficial e corrige a incompatibilidade com Chrome 158 ou posterior (erro `* is not a valid URL`). Os testes originais não foram alterados.
